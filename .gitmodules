@@ -1,0 +1,63 @@
+[submodule "services/hello-world-startos"]
+	path = services/hello-world-startos
+	url = https://github.com/Start9Labs/hello-world-startos
+[submodule "services/start9-pages-startos"]
+	path = services/start9-pages-startos
+	url = https://github.com/Start9Labs/start9-pages-startos
+[submodule "services/electrs-startos"]
+	path = services/electrs-startos
+	url = https://github.com/Start9Labs/electrs-startos
+[submodule "services/cln-startos"]
+	path = services/cln-startos
+	url = https://github.com/Start9Labs/cln-startos
+[submodule "services/mempool-startos"]
+	path = services/mempool-startos
+	url = https://github.com/Start9Labs/mempool-startos
+[submodule "services/cal.com-startos"]
+	path = services/cal.com-startos
+	url = https://github.com/Start9Labs/cal.com-startos
+[submodule "services/jam-startos"]
+	path = services/jam-startos
+	url = https://github.com/Start9Labs/jam-startos
+[submodule "services/nostr-rs-relay-startos"]
+	path = services/nostr-rs-relay-startos
+	url = https://github.com/Start9Labs/nostr-rs-relay-startos
+[submodule "services/home-assistant-startos"]
+	path = services/home-assistant-startos
+	url = https://github.com/Start9Labs/home-assistant-startos
+[submodule "services/bitcoin-core-startos"]
+	path = services/bitcoin-core-startos
+	url = https://github.com/Start9Labs/bitcoin-core-startos
+[submodule "services/albyhub-startos"]
+	path = services/albyhub-startos
+	url = https://github.com/Start9Labs/albyhub-startos
+[submodule "services/ghost-startos"]
+	path = services/ghost-startos
+	url = https://github.com/Start9Labs/ghost-startos
+[submodule "services/nostrudel-startos"]
+	path = services/nostrudel-startos
+	url = https://github.com/Start9Labs/nostrudel-startos
+[submodule "services/searxng-startos"]
+	path = services/searxng-startos
+	url = https://github.com/Start9Labs/searxng-startos
+[submodule "services/vaultwarden-startos"]
+	path = services/vaultwarden-startos
+	url = https://github.com/Start9Labs/vaultwarden-startos
+[submodule "services/jellyfin-startos"]
+	path = services/jellyfin-startos
+	url = https://github.com/Start9Labs/jellyfin-startos
+[submodule "services/lightning-terminal-startos"]
+	path = services/lightning-terminal-startos
+	url = https://github.com/Start9Labs/lightning-terminal-startos
+[submodule "services/ride-the-lightning-startos"]
+	path = services/ride-the-lightning-startos
+	url = https://github.com/Start9Labs/ride-the-lightning-startos
+[submodule "services/lnbits-startos"]
+	path = services/lnbits-startos
+	url = https://github.com/Start9Labs/lnbits-startos
+[submodule "services/lnd-startos"]
+	path = services/lnd-startos
+	url = https://github.com/Start9Labs/lnd-startos
+[submodule "services/fedimint-startos"]
+	path = services/fedimint-startos
+	url = https://github.com/Start9Labs/fedimint-startos
