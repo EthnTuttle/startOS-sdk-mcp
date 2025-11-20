@@ -6,21 +6,50 @@ Model Context Protocol (MCP) server and comprehensive documentation for StartOS 
 
 This repository provides AI-assisted development tools and comprehensive documentation for creating StartOS service packages. It includes:
 
+- **MCP Server** - Working Model Context Protocol server for AI assistance
 - **Complete API Reference** - Full documentation of StartOS SDK v0.4.0
 - **Common Patterns** - Best practices from 21+ production services
 - **Example Services** - Real-world implementations as git submodules
-- **MCP Implementation Plan** - Detailed specification for development tooling
 - **Agent Instructions** - Guidelines for AI-assisted development
+
+## Quick Start
+
+### Using the MCP Server with Claude Desktop
+
+```bash
+# 1. Install dependencies
+npm install
+
+# 2. Build the server
+npm run build
+
+# 3. Configure Claude Desktop (see INSTALLATION.md for details)
+# Add this repo to your claude_desktop_config.json
+
+# 4. Restart Claude Desktop completely
+
+# 5. Start developing with AI assistance!
+```
+
+**See [INSTALLATION.md](INSTALLATION.md) for complete setup instructions.**
 
 ## Repository Structure
 
 ```
 startOS-sdk-mcp/
 ├── README.md                      # This file
-├── AGENT.md                       # Agent instructions and usage guide
+├── INSTALLATION.md                # Setup and usage guide
+├── AGENT.md                       # Agent instructions
 ├── SDK_API_REFERENCE.md           # Complete SDK API documentation
 ├── COMMON_PATTERNS.md             # Patterns from production services
 ├── MCP_IMPLEMENTATION_PLAN.md     # MCP server implementation plan
+├── package.json                   # MCP server dependencies
+├── tsconfig.json                  # TypeScript configuration
+├── src/                           # MCP server source code
+│   ├── index.ts                   # Server entry point
+│   ├── resources.ts               # Resource handlers
+│   └── utils/
+│       └── logger.ts              # Logging (stderr only)
 └── services/                      # Example services (git submodules)
     ├── hello-world-startos/       # Simple example (SDK v0.4.0)
     ├── home-assistant-startos/    # Multi-volume example
@@ -232,10 +261,18 @@ This documentation was created through systematic analysis:
 - Common patterns documentation
 - Agent instructions
 - MCP implementation plan
+- **MCP server Phase 0: Foundation**
+  - ✅ STDIO transport server
+  - ✅ Proper logging (stderr only)
+  - ✅ Resource endpoints (documentation access)
+  - ✅ Basic tools (list-examples, search-patterns)
 
 ### 🚧 In Progress
 
-- MCP server implementation (see MCP_IMPLEMENTATION_PLAN.md)
+- MCP server Phase 1-7: Advanced features (see MCP_IMPLEMENTATION_PLAN.md)
+  - Scaffolding tools
+  - Validation tools
+  - Migration assistants
 
 ### 📋 Planned
 

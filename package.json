@@ -1,0 +1,36 @@
+{
+  "name": "startos-sdk-mcp",
+  "version": "0.1.0",
+  "description": "Model Context Protocol server for StartOS SDK development assistance",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "startos-sdk-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc && chmod +x dist/index.js",
+    "watch": "tsc --watch",
+    "prepare": "npm run build",
+    "inspect": "npx @modelcontextprotocol/inspector node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "startos",
+    "sdk",
+    "development",
+    "assistant"
+  ],
+  "author": "StartOS SDK MCP Contributors",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

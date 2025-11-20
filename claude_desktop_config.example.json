@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "startos-sdk": {
+      "command": "node",
+      "args": [
+        "/ABSOLUTE/PATH/TO/startOS-sdk-mcp/dist/index.js"
+      ],
+      "env": {
+        "LOG_LEVEL": "INFO"
+      }
+    }
+  }
+}
